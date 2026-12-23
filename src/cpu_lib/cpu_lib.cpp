@@ -3,7 +3,7 @@
  * @brief Implementation file for CpuTesting class — Vela Platform (Qualcomm QCS6490)
  * @details Tests the quad-core Kryo CPU running at up to 2.4 GHz.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "cpu_lib.h"
 #include "../platform_vela_qcs6490.h"

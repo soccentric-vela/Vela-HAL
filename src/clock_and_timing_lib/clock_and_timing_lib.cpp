@@ -3,7 +3,7 @@
  * @brief Implementation file for ClockAndTimingTesting class
  *        Targets Vela platform.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "clock_and_timing_lib.h"
 #include "../platform_vela_qcs6490.h"

@@ -3,7 +3,7 @@
  * @brief Implementation file for CameraInterfacesTesting class
  *        Target platform: Vela Platform (Qualcomm QCS6490 + Hexagon DSP)
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "camera_interfaces_lib.h"
 #include "../platform_vela_qcs6490.h"

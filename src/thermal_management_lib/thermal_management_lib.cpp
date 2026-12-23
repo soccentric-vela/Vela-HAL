@@ -4,7 +4,7 @@
  *        Qualcomm QCS6490 has two thermal zones (cpu-thermal and Hexagon DSP south-bridge).
  *        Throttle onset: 80°C; soft shutdown: 85°C.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "thermal_management_lib.h"
 #include "../platform_vela_qcs6490.h"

@@ -4,7 +4,7 @@
  *        Tests the Qualcomm QCS6490 built-in Gigabit Ethernet (1 GbE, not 10 GbE).
  *        Vela does NOT have 10 GbE hardware.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "ethernet_lib.h"
 #include "../platform_vela_qcs6490.h"

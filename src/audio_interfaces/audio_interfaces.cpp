@@ -4,7 +4,7 @@
  * @details Tests ALSA/I2S audio subsystem present on Vela (Qualcomm QCS6490 SoC).
  *          Uses procfs, sysfs and standard POSIX I/O — no external audio libraries required.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "audio_interfaces.h"
 #include "../platform_vela_qcs6490.h"

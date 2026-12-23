@@ -2,7 +2,7 @@
  * @file video_encode_decode_lib.cpp
  * @brief Implementation file for VideoEncodeDecodeTesting class – Vela Platform
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC *
+ * @copyright (C) SOCCENTRIC LLC *
  * Vela video codec hardware specifications (Qualcomm QCS6490 VPU / Hexagon DSP):
  *   vela_compatible-codec (V4L2 M2M firmware codec via VPU):
  *     - H.264 encode up to 1920×1080 @ 60 fps

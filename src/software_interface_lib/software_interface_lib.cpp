@@ -6,7 +6,7 @@
  *        NVIDIA-specific and not present on Vela; those tests document the
  *        equivalent Vela accelerator stack (VideoCore VII / libcamera / MMAL).
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "software_interface_lib.h"
 #include "../platform_vela_qcs6490.h"
